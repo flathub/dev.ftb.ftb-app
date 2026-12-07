@@ -1,8 +1,8 @@
 app-id: dev.ftb.ftb-app
 base: org.electronjs.Electron2.BaseApp
-base-version: '25.08'
+base-version: '26.08'
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: ftb.sh
 
@@ -17,7 +17,6 @@ finish-args:
   - --share=network
   - --filesystem=~/.ftba:create # Home folder for the FTB App
   - --filesystem=xdg-run/app/com.discordapp.Discord:create # Needed for mods that integrate with Discord RPC
-
   - --env=XCURSOR_PATH=/run/host/user-share/icons:/run/host/share/icons
 
 modules:
